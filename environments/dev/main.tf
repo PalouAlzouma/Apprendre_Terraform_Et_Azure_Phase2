@@ -62,16 +62,16 @@ module "storage" {
 module "compute" {
   source = "../../modules/compute"
 
-  project              = var.project
-  environment          = var.environment
-  location             = var.location
-  resource_group_name  = azurerm_resource_group.main.name
-  subnet_id            = module.networking.subnet_id
-  nsg_id               = module.networking.nsg_id
-  vm_size              = var.vm_size
-  admin_username       = var.admin_username
-  ssh_public_key_path  = var.ssh_public_key_path
-  os_disk_size_gb      = var.os_disk_size_gb
-  storage_account_uri  = module.storage.primary_blob_endpoint
-  tags                 = local.common_tags
+  project             = var.project
+  environment         = var.environment
+  location            = var.location
+  resource_group_name = azurerm_resource_group.main.name
+  subnet_id           = module.networking.subnet_id
+  nsg_id              = module.networking.nsg_id
+  vm_size             = var.vm_size
+  admin_username      = var.admin_username
+  ssh_public_key_path = var.ssh_public_key_path
+  os_disk_size_gb     = var.os_disk_size_gb
+  storage_account_uri = module.storage.primary_blob_endpoint
+  tags                = local.common_tags
 }
