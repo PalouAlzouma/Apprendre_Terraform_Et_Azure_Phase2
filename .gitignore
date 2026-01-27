@@ -1,0 +1,275 @@
+# ================================
+# GITIGNORE - PHASE 2 TERRAFORM & AZURE
+# ================================
+
+# ================================
+# FICHIERS TERRAFORM
+# ================================
+
+# State files - Contiennent l'état de l'infrastructure et des SECRETS
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Fichiers de variables contenant potentiellement des secrets
+*.tfvars
+*.tfvars.json
+
+# EXCEPTION : Garder les fichiers d'exemple
+!terraform.tfvars.example
+!*.tfvars.example
+
+# Répertoire des providers et modules téléchargés
+.terraform/
+.terraform.lock.hcl
+
+# Plans Terraform sauvegardés (peuvent contenir des secrets)
+*.tfplan
+tfplan
+*.tfplan.*
+
+# Fichiers de configuration CLI
+.terraformrc
+terraform.rc
+
+# ================================
+# FICHIERS AZURE
+# ================================
+
+# Credentials Azure CLI
+.azure/
+
+# ================================
+# VARIABLES D'ENVIRONNEMENT
+# ================================
+
+# Fichiers contenant des secrets
+.env
+.env.local
+.env.*.local
+*.env
+
+# EXCEPTION : Garder les templates
+!env.example
+!.env.example
+
+# ================================
+# CLÉS SSH
+# ================================
+
+# Clés privées SSH (NE JAMAIS COMMITER!)
+*.pem
+*.key
+id_rsa
+id_rsa_azure
+*.ppk
+
+# EXCEPTION : Les clés publiques peuvent être commitées
+!*.pub
+
+# ================================
+# LOGS ET FICHIERS TEMPORAIRES
+# ================================
+
+# Logs généraux
+*.log
+logs/
+*.out
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Fichiers de backup
+*.backup
+*.bak
+*.orig
+
+# ================================
+# HISTORIQUE (Visual Studio Code)
+# ================================
+
+# Dossier .history généré par VSCode
+.history/
+**/.history/
+
+# ================================
+# SYSTÈME D'EXPLOITATION
+# ================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ================================
+# IDE ET ÉDITEURS
+# ================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains (IntelliJ, PyCharm, WebStorm, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+nbproject/
+
+# ================================
+# FICHIERS SECRETS ET SENSIBLES
+# ================================
+
+# Fichiers contenant des mots de passe ou secrets
+*secret*
+*password*
+*credentials*
+*token*
+
+# EXCEPTION : Noms de fichiers légitimes
+!README.md
+!*secret*.example
+
+# Certificats
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# ================================
+# DOSSIERS DE BUILD ET CACHE
+# ================================
+
+# Node modules (si utilisé pour des scripts)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python (si utilisé pour des scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# ================================
+# FICHIERS PROJET SPÉCIFIQUES
+# ================================
+
+# Dossier de tests locaux
+test/
+tests/local/
+
+# Fichiers de notes personnelles
+NOTES.md
+TODO.md
+notes/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# ================================
+# TERRAFORM CLOUD / ENTERPRISE
+# ================================
+
+# Credentials Terraform Cloud
+.terraform.d/credentials.tfrc.json
+
+# ================================
+# ENVIRONNEMENTS - STATES SPÉCIFIQUES
+# ================================
+
+# States par environnement (déjà couverts par *.tfstate mais explicité)
+environments/dev/.terraform/
+environments/dev/*.tfstate
+environments/dev/*.tfstate.*
+environments/dev/tfplan
+
+environments/staging/.terraform/
+environments/staging/*.tfstate
+environments/staging/*.tfstate.*
+environments/staging/tfplan
+
+environments/prod/.terraform/
+environments/prod/*.tfstate
+environments/prod/*.tfstate.*
+environments/prod/tfplan
+
+# ================================
+# AUTRES
+# ================================
+
+# Fichiers de configuration locale
+.local/
+local/
+*.local
+
+# Fichiers générés par les scripts
+generated/
+output/
+
+# Dossiers de sauvegarde
+backup/
+backups/
