@@ -82,5 +82,5 @@ if az group show --name "$RG_NAME" &> /dev/null; then
     echo "Suppression manuelle..."
     az group delete --name "$RG_NAME" --yes --no-wait
 else
-    echo "OK: Resource Group supprimé de Azure"
+    echo "OK: Resource Group $RG_NAME est supprimé avec succès dans Azure"
 fi
