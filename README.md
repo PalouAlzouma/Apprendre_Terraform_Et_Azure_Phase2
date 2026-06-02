@@ -177,7 +177,7 @@ phase2-modularisation/
 
 ```bash
 # Si depuis Git
-git clone <URL_DU_REPO>
+git clone https://github.com/PalouAlzouma/Apprendre_Terraform_Et_Azure_Phase2
 cd phase2-modularisation
 
 # Ou créer la structure manuellement
@@ -748,7 +748,7 @@ az vm restart --resource-group rg-webapp-dev --name vm-webapp-dev
    - Peut être interrompu par Azure
    - Recommandé uniquement pour DEV
 
-## Prochaines Étapes
+## Prochaine Étape
 
 ### Phase 3 : Networking Avancé
 
@@ -756,20 +756,6 @@ az vm restart --resource-group rg-webapp-dev --name vm-webapp-dev
 - Load Balancer et availability sets
 - Azure Bastion pour connexions sécurisées
 - Application Gateway
-
-### Phase 4 : Sécurité Avancée
-
-- Azure Key Vault pour secrets
-- Managed Identity
-- Private Endpoints
-- Network Security avancée
-
-### Phase 5 : CI/CD avec GitLab
-
-- Pipeline automatisé
-- Déploiement continu
-- Tests automatisés
-- State remote dans Azure Storage
 
 ## Ressources Utiles
 
