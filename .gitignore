@@ -16,7 +16,6 @@ crash.log
 crash.*.log
 
 # Fichiers de variables contenant potentiellement des secrets
-*.tfvars
 *.tfvars.json
 
 # EXCEPTION : Garder les fichiers d'exemple
